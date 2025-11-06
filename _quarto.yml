@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "QianmuZheng_final project"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Analysis"
+        href: assignment-1.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-location: left
+
+
+
+
